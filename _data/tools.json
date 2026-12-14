@@ -120,6 +120,14 @@
     "url": "https://www.calcmycompound.com/en/"
   },
   {
+    "category": "Finance Tools",
+    "description": "Estimates eBay selling fees, net profit, margin and break-even price for US, UK and German sellers using free manual inputs.",
+    "featured": false,
+    "name": "SoldFetch eBay Fee & Profit Calculator",
+    "pricing": "Free",
+    "url": "https://soldfetch.com/tools/ebay-fee-profit-calculator"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
